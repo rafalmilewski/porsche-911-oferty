@@ -2,6 +2,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { FINDER_COUNTRIES, scrapeFinderCountry, scrapeOtomoto } from './sources.mjs';
+import { FINDER_ENABLED } from './config.mjs';
 import { merge } from './merge.mjs';
 
 const OUT = new URL('../docs/data/listings.json', import.meta.url);
@@ -37,7 +38,7 @@ async function main() {
 
   const only = process.env.ONLY_SOURCES ? process.env.ONLY_SOURCES.split(',') : null;
   const jobs = [
-    ...FINDER_COUNTRIES.map((c) => [`finder-${c[0]}`, () => scrapeFinderCountry(page, c, log)]),
+    ...(FINDER_ENABLED ? FINDER_COUNTRIES : []).map((c) => [`finder-${c[0]}`, () => scrapeFinderCountry(page, c, log)]),
     ['otomoto', () => scrapeOtomoto(page, log)],
   ].filter(([k]) => !only || only.includes(k));
 

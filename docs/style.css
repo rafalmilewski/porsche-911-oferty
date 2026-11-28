@@ -106,3 +106,10 @@ a { color: inherit; }
   .stats { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
 }
 .filters .chk input { width: auto; margin: 0; }
+
+.finder { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin: 0 0 16px; box-shadow: var(--shadow); }
+.finder h2 { margin: 0 0 4px; font-size: 16px; }
+.finder p { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+.flinks { display: flex; flex-wrap: wrap; gap: 8px; }
+.flinks a { background: var(--chip); border-radius: 99px; padding: 5px 12px; text-decoration: none; font-size: 14px; }
+.flinks a:hover { background: var(--line); }

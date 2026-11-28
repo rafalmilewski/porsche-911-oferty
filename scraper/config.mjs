@@ -1,5 +1,9 @@
 // Ustawienia wyszukiwania. Zmień tutaj, jeśli chcesz inne wersje lub kraje.
 
+// Porsche Finder blokuje ruch automatyczny z serwerów (Vercel Security Checkpoint),
+// dlatego domyślnie jest wyłączony. Strona pokazuje zamiast tego gotowe linki do wyszukiwań.
+export const FINDER_ENABLED = process.env.FINDER_ENABLED === '1';
+
 // Wersje 911 w Porsche Finder (parametr "category" w adresie wyszukiwania).
 export const FINDER_CATEGORIES = [
   '911-carrera-4s-coupe',
