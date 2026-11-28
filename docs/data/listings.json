@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T17:31:04.036Z",
+ "updatedAt": "2026-11-28T17:36:08.817Z",
  "rates": {
   "EUR": 4.4673,
   "CHF": 4.8775,
@@ -7,46 +7,6 @@
   "table": "231/A/NBP/2026"
  },
  "status": {
-  "finder-pl": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-de": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-at": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-ch": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-nl": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-be": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-lu": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-fr": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-it": {
-   "ok": true,
-   "count": 0
-  },
-  "finder-es": {
-   "ok": true,
-   "count": 0
-  },
   "otomoto": {
    "ok": true,
    "count": 16
