@@ -105,3 +105,4 @@ a { color: inherit; }
   .filters { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
   .stats { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
 }
+.filters .chk input { width: auto; margin: 0; }
