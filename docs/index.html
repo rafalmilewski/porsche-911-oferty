@@ -6,22 +6,35 @@
 <title>Porsche 911 Carrera 4 / 4S</title>
 <meta name="description" content="Codziennie odświeżana lista ofert Porsche 911 Carrera 4 i Carrera 4S (coupé, bez uszkodzeń) z Otomoto i linki do Porsche Finder.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='25' font-size='26'%3E🏁%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <h1>Porsche 911 <span>Carrera 4 / 4S</span></h1>
-    <p class="sub">Carrera 4 i Carrera 4S coupé, bez uszkodzeń — oferty gotowe do zakupu z Otomoto (odświeżane codziennie) i szybkie linki do Porsche Approved w Polsce i Europie Zachodniej.</p>
+<header class="hero">
+  <div class="wrap hero-in">
+    <p class="kicker">Rynek wtórny · aktualizacja codziennie</p>
+    <h1><span class="num">911</span><span class="ver">Carrera 4 <em>/</em> 4S</span></h1>
+    <p class="sub">Coupé z napędem na cztery koła, bez uszkodzeń. Oferty z Otomoto odświeżane każdego ranka oraz szybkie wyszukiwania Porsche Approved w Polsce i Europie Zachodniej.</p>
     <p class="meta" id="meta">Wczytywanie…</p>
   </div>
+  <svg class="flyline" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <path d="M40 190 L150 186 C210 182 250 160 300 150 C380 132 430 92 520 60 C600 34 700 30 780 46 C860 62 930 110 1010 140 C1070 160 1120 168 1160 176 L1170 190" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    <path d="M560 70 C620 52 700 52 760 66 L820 104 L590 104 Z" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>
+    <circle cx="300" cy="190" r="44" fill="none" stroke="currentColor" stroke-width="3"/>
+    <circle cx="300" cy="190" r="20" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+    <circle cx="960" cy="190" r="44" fill="none" stroke="currentColor" stroke-width="3"/>
+    <circle cx="960" cy="190" r="20" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+  </svg>
+  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i></div>
 </header>
 
 <main class="wrap">
-  <section class="stats" id="stats"></section>
+  <section class="cluster" id="stats" aria-label="Podsumowanie"></section>
 
   <section class="finder">
-    <h2>Porsche Approved (Porsche Finder)</h2>
+    <h2 class="sec">Porsche Approved <small>Porsche Finder</small></h2>
     <p>Porsche Finder blokuje automatyczne pobieranie ofert, więc nie ma ich w zestawieniu powyżej. Tu są gotowe wyszukiwania 911 Carrera 4 i Carrera 4S coupé w każdym kraju. Porsche Finder pokazuje też auta po wypadku, więc zwróć uwagę na opis „Co najmniej jeden wypadek” na karcie oferty. Na stronie wyników możesz włączyć „Wyślij mi nowe wyniki e-mailem”, żeby dostawać nowe oferty od Porsche.</p>
     <div class="flinks">
       <a href="https://finder.porsche.com/pl/pl-PL/search/911?model=911&amp;category=911-carrera-4-coupe&amp;category=911-carrera-4s-coupe" target="_blank" rel="noopener">Polska</a>
@@ -108,7 +121,7 @@
     <button type="button" id="f-reset" class="link">Wyczyść filtry</button>
   </section>
 
-  <p class="count" id="count"></p>
+  <div class="bar"><h2 class="sec">Oferty</h2><p class="count" id="count"></p></div>
   <section class="grid" id="list" aria-live="polite"></section>
 
   <details class="removed" id="removed-box">

@@ -125,14 +125,18 @@
     const prices = L.map((l) => l.pricePLN).filter(Boolean).sort((a, b) => a - b);
     const fresh = L.filter((l) => daysAgo(l.firstSeen) <= 1 && data.firstRun !== l.firstSeen).length;
     const drops = L.filter((l) => priceChange(l)?.dir === 'down').length;
-    const k = (v) => `${fmt.format(Math.round(v / 1000))} tys. zł`;
-    $('stats').innerHTML = [
-      [pl.length, 'ofert w Polsce'],
-      ...(ab.length ? [[ab.length, 'ofert za granicą']] : []),
-      [prices.length ? `${k(prices[0])} – ${k(prices[prices.length - 1])}` : '—', 'zakres cen'],
-      [fresh, 'nowych od wczoraj'],
-      [drops, 'obniżek cen'],
-    ].map(([v, t]) => `<div class="stat"><b>${v}</b><span>${t}</span></div>`).join('');
+    const k = (v) => fmt.format(Math.round(v / 1000));
+    const max = Math.max(L.length, 1);
+    const dials = [
+      [pl.length, 'ofert', 'w Polsce', pl.length / max],
+      ...(ab.length ? [[ab.length, 'ofert', 'za granicą', ab.length / max]] : []),
+      [prices.length ? k(prices[0]) : '—', 'tys. zł', 'najtaniej', 0.25],
+      [prices.length ? k(prices[prices.length - 1]) : '—', 'tys. zł', 'najdrożej', 0.9],
+      [fresh, 'nowych', 'od wczoraj', Math.min(fresh / max * 3, 1)],
+      [drops, 'obniżek', 'cen', Math.min(drops / max * 3, 1)],
+    ];
+    $('stats').innerHTML = dials.map(([v, u, t, f]) =>
+      `<div class="dial" style="--f:${Math.max(0.04, f).toFixed(3)}"><div class="face"><b>${v}</b><span class="u">${u}</span></div><span class="t">${t}</span></div>`).join('');
   }
 
   function removed() {
