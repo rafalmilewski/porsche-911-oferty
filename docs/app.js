@@ -128,7 +128,7 @@
     const k = (v) => `${fmt.format(Math.round(v / 1000))} tys. zł`;
     $('stats').innerHTML = [
       [pl.length, 'ofert w Polsce'],
-      [ab.length, 'ofert za granicą'],
+      ...(ab.length ? [[ab.length, 'ofert za granicą']] : []),
       [prices.length ? `${k(prices[0])} – ${k(prices[prices.length - 1])}` : '—', 'zakres cen'],
       [fresh, 'nowych od wczoraj'],
       [drops, 'obniżek cen'],
@@ -150,6 +150,17 @@
     $('f-gen').insertAdjacentHTML('beforeend', gens.map((g) => `<option>${esc(g)}</option>`).join(''));
   }
 
+  function hideUseless() {
+    // Ukryj filtry, które nic nie zmieniają (np. gdy wszystkie oferty są z jednego kraju i źródła).
+    const uniq = (f) => new Set(data.listings.map(f)).size;
+    const hide = (id, cond) => { const el = $(id); el.closest('label').hidden = cond; if (cond) { if (el.type === 'checkbox') el.checked = false; else el.value = ''; } };
+    hide('f-country', uniq((l) => l.country) < 2);
+    hide('f-market', uniq((l) => l.market) < 2);
+    hide('f-source', uniq((l) => l.source) < 2);
+    hide('f-cond', uniq((l) => l.condition) < 2);
+    hide('f-dups', !data.listings.some((l) => l.duplicateOf));
+  }
+
   function meta() {
     const d = new Date(data.updatedAt);
     const bad = Object.entries(data.status || {}).filter(([, s]) => !s.ok).map(([k]) => k.replace('finder-', 'Finder ').replace('otomoto', 'Otomoto'));
@@ -165,7 +176,7 @@
       data = d;
       // przy pierwszym przebiegu wszystkie oferty są "nowe" — nie oznaczaj ich
       data.firstRun = data.listings.length && data.listings.every((l) => l.firstSeen === data.listings[0].firstSeen) ? data.listings[0].firstSeen : null;
-      meta(); fillSelects(); loadFilters(); stats(); removed(); apply();
+      meta(); fillSelects(); loadFilters(); hideUseless(); stats(); removed(); apply();
       for (const id of FILTER_IDS) $(id).addEventListener(['f-price', 'f-km', 'f-year'].includes(id) ? 'input' : 'change', apply);
       $('f-reset').addEventListener('click', () => {
         for (const id of FILTER_IDS) { const el = $(id); if (el.type === 'checkbox') el.checked = false; else el.value = el.tagName === 'SELECT' ? el.options[0].value : ''; }
