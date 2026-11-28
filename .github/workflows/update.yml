@@ -1,0 +1,64 @@
+name: Odśwież oferty
+
+on:
+  schedule:
+    - cron: '15 4 * * *'   # codziennie ok. 5:15 czasu polskiego (zimą), 6:15 latem
+  workflow_dispatch:
+    inputs:
+      only_sources:
+        description: 'Opcjonalnie: tylko te źródła, np. finder-pl,otomoto'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-listings
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalacja
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Testy parsera
+        run: npm test
+
+      - name: Pobieranie ofert
+        env:
+          ONLY_SOURCES: ${{ github.event.inputs.only_sources }}
+        run: npm run scrape
+
+      - name: Zapis danych
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/listings.json
+          if git diff --cached --quiet; then
+            echo "Brak zmian."
+          else
+            git commit -m "Oferty: $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Zrzuty ekranu przy błędach
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug
+          path: debug-*.png
+          if-no-files-found: ignore
+          retention-days: 7

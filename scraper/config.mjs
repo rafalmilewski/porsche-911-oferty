@@ -1,0 +1,40 @@
+// Ustawienia wyszukiwania. Zmień tutaj, jeśli chcesz inne wersje lub kraje.
+
+// Wersje 911 w Porsche Finder (parametr "category" w adresie wyszukiwania).
+export const FINDER_CATEGORIES = [
+  '911-carrera-4s-coupe',
+  '911-carrera-4s-convertible',
+  '911-targa-4s',
+];
+
+// Kraje Porsche Finder: [kod kraju, locale, nazwa po polsku, rynek]
+export const FINDER_COUNTRIES = [
+  ['pl', 'pl-PL', 'Polska', 'PL'],
+  ['de', 'de-DE', 'Niemcy', 'EU'],
+  ['at', 'de-AT', 'Austria', 'EU'],
+  ['ch', 'de-CH', 'Szwajcaria', 'CH'],
+  ['nl', 'nl-NL', 'Holandia', 'EU'],
+  ['be', 'fr-BE', 'Belgia', 'EU'],
+  ['lu', 'fr-LU', 'Luksemburg', 'EU'],
+  ['fr', 'fr-FR', 'Francja', 'EU'],
+  ['it', 'it-IT', 'Włochy', 'EU'],
+  ['es', 'es-ES', 'Hiszpania', 'EU'],
+];
+
+// Otomoto: wszystkie 911 bez uszkodzeń, od najnowszych; wersję 4S wybiera filtr poniżej.
+export const OTOMOTO_URL =
+  'https://www.otomoto.pl/osobowe/porsche/911?search%5Bfilter_enum_damaged%5D=0&search%5Border%5D=created_at_first%3Adesc';
+
+// Wersja 4S: "Carrera 4S", "Targa 4S", "Carrera 4 S" itd. (nie łapie "4 GTS").
+export const IS_4S = /\b4\s?S\b/i;
+
+// Słowa sugerujące szkodę w tytule/opisie (oferta jest pomijana).
+export const DAMAGE_WORDS = /(uszkodz|po kolizji|po wypadku|do naprawy|powypadk|salvage|odzysk|copart|iaai)/i;
+
+// Limity bezpieczeństwa i grzeczności wobec serwisów.
+export const MAX_PAGES_PER_SOURCE = 40;
+export const DELAY_MS = [2500, 5000]; // losowa przerwa między stronami
+
+// Orientacyjne koszty sprowadzenia (tylko szacunek, nie porada podatkowa).
+export const EXCISE_RATE = 0.186; // akcyza dla silnika > 2,0 l
+export const IMPORT_FIXED_PLN = 6000; // transport, opłaty, rejestracja (zgrubnie)
