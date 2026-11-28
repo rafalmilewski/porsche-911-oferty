@@ -19,7 +19,16 @@ export async function scrapeFinderCountry(page, [cc, locale, countryName, market
     const hasCards = await page.locator('[data-testid="searchlistitem-card"]').first()
       .waitFor({ timeout: 15000 }).then(() => true).catch(() => false);
     pages++;
-    if (!hasCards) break;
+    if (!hasCards) {
+      if (p === 1) {
+        const diag = await page.evaluate(() => ({ title: document.title, url: location.href, text: document.body?.innerText?.slice(0, 400) }));
+        log(`Porsche Finder ${cc}: brak ofert na 1. stronie; tytuł="${diag.title}" url=${diag.url} treść="${(diag.text || '').replace(/\s+/g, ' ')}"`);
+        await page.screenshot({ path: `debug-finder-${cc}.png` }).catch(() => {});
+        const looksLikeSearch = /911/.test(diag.title + diag.text) && /(Filt|Sort)/i.test(diag.text || '');
+        if (!looksLikeSearch) throw new Error('strona wyników nie wczytała się (możliwa blokada)');
+      }
+      break;
+    }
     const cards = await page.evaluate(() => {
       const seen = new Set(); const res = [];
       for (const c of document.querySelectorAll('[data-testid="searchlistitem-card"]')) {
