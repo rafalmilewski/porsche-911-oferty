@@ -1,5 +1,5 @@
 // Parsowanie kart ofert Porsche Finder (tekst karty w różnych językach) i ofert Otomoto.
-import { IS_4S, DAMAGE_WORDS } from './config.mjs';
+import { IS_C4, EXCLUDE_VARIANTS, DAMAGE_WORDS } from './config.mjs';
 
 const NO_ACCIDENT = [
   'unfallfrei', 'keine unfälle', 'brak wypadków', "pas d'accident", 'pas d’accident',
@@ -46,8 +46,7 @@ export function bodyFromTitle(t) {
 }
 
 export function variantFromTitle(t) {
-  const b = bodyFromTitle(t);
-  return b === 'Targa' ? 'Targa 4S' : b === 'Cabriolet' ? 'Carrera 4S Cabriolet' : 'Carrera 4S';
+  return /4\s?S\b/i.test(t) ? 'Carrera 4S' : 'Carrera 4';
 }
 
 function gearboxNorm(s) {
@@ -131,14 +130,15 @@ export function parseFinderCard(text, { href, img, country, countryName, market,
   };
 }
 
-/** Zamienia ogłoszenie z danych Otomoto (__NEXT_DATA__) na wspólny format; null, jeśli to nie 4S lub szkoda. */
+/** Zamienia ogłoszenie z danych Otomoto (__NEXT_DATA__) na wspólny format; null, jeśli to nie Carrera 4/4S coupé lub szkoda. */
 export function parseOtomotoNode(node) {
   const p = Object.fromEntries((node.parameters || []).map((x) => [x.key, x]));
   const version = p.version?.displayValue || '';
   const title = node.title || '';
   const desc = node.shortDescription || '';
-  if (!IS_4S.test(`${title} ${version}`)) return null;
-  if (/GTS|Turbo|GT3|GT2/i.test(`${title} ${version}`) && !IS_4S.test(version)) return null;
+  const name = `${title.replace(/^Porsche\s+911\s*/i, '')} | ${version}`;
+  if (!(IS_C4.test(title) || IS_C4.test(version.trim()))) return null;
+  if (EXCLUDE_VARIANTS.test(name)) return null;
   if (DAMAGE_WORDS.test(`${title} ${desc}`)) return null;
   const year = p.year ? +p.year.value : null;
   const flags = [];
@@ -154,7 +154,7 @@ export function parseOtomotoNode(node) {
     url: node.url,
     title: `${title}${version && !title.includes(version) ? ` (${version})` : ''}`,
     variant: variantFromTitle(`${title} ${version}`),
-    body: bodyFromTitle(`${title} ${version} ${desc}`),
+    body: bodyFromTitle(`${title} ${version}`),
     generation: generationFromYear(year),
     year,
     firstReg: null,

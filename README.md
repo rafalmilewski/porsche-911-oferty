@@ -1,9 +1,9 @@
 # Porsche 911 4S – oferty
 
-Strona z codziennie odświeżaną listą ofert Porsche 911 **Carrera 4S, Carrera 4S Cabriolet i Targa 4S** (nowe od ręki i używane):
+Strona z codziennie odświeżaną listą ofert Porsche 911 **Carrera 4 i Carrera 4S coupé, bez uszkodzeń** (bez Targi i kabrioletów; nowe od ręki i używane):
 
 - **Otomoto** – tylko oferty oznaczone jako nieuszkodzone, pobierane automatycznie codziennie,
-- **Porsche Finder** (Polska i 9 krajów Europy Zachodniej) – gotowe linki do wyszukiwań 4S. Porsche Finder blokuje automatyczne pobieranie z serwerów (Vercel Security Checkpoint), więc ten kod jest wyłączony (`FINDER_ENABLED=1` go włącza, np. do uruchomienia lokalnie).
+- **Porsche Finder** (Polska i 9 krajów Europy Zachodniej) – gotowe linki do wyszukiwań Carrera 4 i 4S coupé. Porsche Finder blokuje automatyczne pobieranie z serwerów (Vercel Security Checkpoint), więc ten kod jest wyłączony (`FINDER_ENABLED=1` go włącza, np. do uruchomienia lokalnie).
 
 ## Jak to działa
 

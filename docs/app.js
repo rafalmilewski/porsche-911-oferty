@@ -4,8 +4,8 @@
   const money = (v, cur) => v == null ? '—' : `${fmt.format(v)} ${cur === 'PLN' ? 'zł' : cur === 'EUR' ? '€' : cur}`;
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const COND = { new: 'Nowy', approved: 'Porsche Approved', used: 'Używany' };
-  const FILTER_IDS = ['f-market', 'f-country', 'f-source', 'f-cond', 'f-gen', 'f-body', 'f-gear', 'f-price', 'f-km', 'f-year', 'f-sort', 'f-onlynew', 'f-accident', 'f-dups'];
-  const STORE = 'p911-filters';
+  const FILTER_IDS = ['f-market', 'f-country', 'f-source', 'f-cond', 'f-gen', 'f-body', 'f-gear', 'f-price', 'f-km', 'f-year', 'f-sort', 'f-onlynew', 'f-dups'];
+  const STORE = 'p911-c4-filters';
   let data = null;
 
   function daysAgo(dateStr) {
@@ -46,13 +46,15 @@
       if (f['f-source'] && l.source !== f['f-source']) return false;
       if (f['f-cond'] === 'usedall' ? l.condition === 'new' : f['f-cond'] && l.condition !== f['f-cond']) return false;
       if (f['f-gen'] && !String(l.generation || '').startsWith(f['f-gen'])) return false;
-      if (f['f-body'] && l.body !== f['f-body']) return false;
+      if (f['f-body'] && l.variant !== f['f-body']) return false;
       if (f['f-gear'] && l.gearbox !== f['f-gear']) return false;
       if ((l.pricePLN ?? 0) > maxP) return false;
       if ((l.mileage ?? 0) > maxKm) return false;
       if (minY && (l.year ?? 0) < minY) return false;
       if (f['f-onlynew'] && daysAgo(l.firstSeen) > 1) return false;
-      if (!f['f-accident'] && l.accident === true) return false;
+      if (l.accident === true) return false;
+      if (l.body && l.body !== 'Coupe') return false;
+      if (l.variant !== 'Carrera 4' && l.variant !== 'Carrera 4S') return false;
       if (!f['f-dups'] && l.duplicateOf) return false;
       return true;
     });
@@ -84,7 +86,7 @@
       l.generation && `gen. ${l.generation}`,
       l.mileage != null && `${fmt.format(l.mileage)} km`,
       l.firstReg && `rej. ${l.firstReg}`,
-      l.body,
+      l.variant,
       l.gearbox,
       l.powerKw && `${Math.round(l.powerKw * 1.36)} KM`,
       l.colorExt,
@@ -112,12 +114,12 @@
   }
 
   function render(list) {
-    $('count').textContent = `Pokazano ${list.length} z ${data.listings.length} ofert`;
+    $('count').textContent = `Pokazano ${list.length} z ${data.listings.filter((l) => !l.accident && !l.duplicateOf && l.body === 'Coupe').length} ofert`;
     $('list').innerHTML = list.length ? list.map(card).join('') : '<p class="empty">Brak ofert spełniających filtry.</p>';
   }
 
   function stats() {
-    const L = data.listings.filter((l) => !l.accident && !l.duplicateOf);
+    const L = data.listings.filter((l) => !l.accident && !l.duplicateOf && l.body === 'Coupe');
     const pl = L.filter((l) => l.market === 'PL');
     const ab = L.filter((l) => l.market !== 'PL');
     const prices = L.map((l) => l.pricePLN).filter(Boolean).sort((a, b) => a - b);

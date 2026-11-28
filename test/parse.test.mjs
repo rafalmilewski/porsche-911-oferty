@@ -43,7 +43,7 @@ test('Finder PL nowy', () => {
   assert.equal(l.currency, 'PLN');
   assert.equal(l.mileage, 0);
   assert.equal(l.dealer, 'Porsche Centrum Sopot');
-  assert.equal(l.variant, 'Targa 4S');
+  assert.equal(l.variant, 'Carrera 4S');
 });
 
 test('Finder NL bez linii o wypadku, CH waluta, FR/ES', () => {
@@ -87,6 +87,20 @@ const otoNode = (over = {}) => ({
   ],
   sellerLink: { name: 'Porsche Centrum Warszawa' },
   ...over,
+});
+
+test('Otomoto: tylko Carrera 4 / 4S coupé', () => {
+  const v = (title, version) => parseOtomotoNode(otoNode({ title, parameters: [{ key: 'version', displayValue: version, value: 'x' }, ...otoNode().parameters.slice(1)] }));
+  assert.equal(v('Porsche 911 Carrera 4', 'Carrera 4')?.variant, 'Carrera 4');
+  assert.equal(v('Porsche 911 Carrera 4S PDK', 'Carrera 4S')?.variant, 'Carrera 4S');
+  assert.equal(v('Porsche 911 Carrera 4 S Tiptronic', '')?.variant, 'Carrera 4S');
+  assert.equal(v('Porsche 911 992 C4S', '4S')?.variant, 'Carrera 4S');
+  assert.equal(v('Porsche 911 Targa 4S', 'Targa 4S'), null);
+  assert.equal(v('Porsche 911 Carrera 4S Cabriolet', 'Carrera 4S'), null);
+  assert.equal(v('Porsche 911 Carrera 4 GTS', 'Carrera 4 GTS'), null);
+  assert.equal(v('Porsche 911 Carrera T', 'Carrera T'), null);
+  assert.equal(v('Porsche 911 Carrera S', 'Carrera S'), null);
+  assert.equal(v('Porsche 911 Turbo S', 'Turbo S'), null);
 });
 
 test('Otomoto: 4S przechodzi, GTS i szkoda odpadają', () => {

@@ -6,9 +6,8 @@ export const FINDER_ENABLED = process.env.FINDER_ENABLED === '1';
 
 // Wersje 911 w Porsche Finder (parametr "category" w adresie wyszukiwania).
 export const FINDER_CATEGORIES = [
+  '911-carrera-4-coupe',
   '911-carrera-4s-coupe',
-  '911-carrera-4s-convertible',
-  '911-targa-4s',
 ];
 
 // Kraje Porsche Finder: [kod kraju, locale, nazwa po polsku, rynek]
@@ -25,12 +24,14 @@ export const FINDER_COUNTRIES = [
   ['es', 'es-ES', 'Hiszpania', 'EU'],
 ];
 
-// Otomoto: wszystkie 911 bez uszkodzeń, od najnowszych; wersję 4S wybiera filtr poniżej.
+// Otomoto: wszystkie 911 bez uszkodzeń, od najnowszych; wersję wybiera filtr poniżej.
 export const OTOMOTO_URL =
   'https://www.otomoto.pl/osobowe/porsche/911?search%5Bfilter_enum_damaged%5D=0&search%5Border%5D=created_at_first%3Adesc';
 
-// Wersja 4S: "Carrera 4S", "Targa 4S", "Carrera 4 S" itd. (nie łapie "4 GTS").
-export const IS_4S = /\b4\s?S\b/i;
+// Tylko coupé Carrera 4 i Carrera 4S ("Carrera 4", "Carrera 4S", "Carrera 4 S", wersja "4"/"4S").
+export const IS_C4 = /(carrera\s*4\s?s?\b|\bC4\s?S?\b|^4\s?s?$)/i;
+// Wykluczenia: inne wersje i nadwozia.
+export const EXCLUDE_VARIANTS = /(GTS|Turbo|GT\s?[23]|Targa|Cabrio|Convertible|Speedster|Sport Classic|Dakar|\bT\b)/i;
 
 // Słowa sugerujące szkodę w tytule/opisie (oferta jest pomijana).
 export const DAMAGE_WORDS = /(uszkodz|po kolizji|po wypadku|do naprawy|powypadk|salvage|odzysk|copart|iaai)/i;
