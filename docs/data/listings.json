@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-04T05:17:00.933Z",
+ "updatedAt": "2026-12-05T13:25:14.012Z",
  "rates": {
-  "EUR": 4.4418,
-  "CHF": 4.8346,
-  "date": "2026-12-03",
-  "table": "235/A/NBP/2026"
+  "EUR": 4.449,
+  "CHF": 4.822,
+  "date": "2026-12-04",
+  "table": "236/A/NBP/2026"
  },
  "status": {
   "otomoto": {
    "ok": true,
-   "count": 20
+   "count": 21
   }
  },
  "listings": [
@@ -54,7 +54,7 @@
      "price": 629900
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6152018821",
@@ -97,7 +97,7 @@
      "price": 234800
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6151972569",
@@ -140,7 +140,7 @@
      "price": 575000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6151881389",
@@ -183,7 +183,7 @@
      "price": 249000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6151768172",
@@ -226,7 +226,7 @@
      "price": 629000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6151716425",
@@ -269,7 +269,7 @@
      "price": 363911
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6151584469",
@@ -312,7 +312,7 @@
      "price": 220000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6151512010",
@@ -355,7 +355,7 @@
      "price": 669000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6151080766",
@@ -371,7 +371,7 @@
    "year": 2022,
    "firstReg": null,
    "mileage": 24523,
-   "price": 594900,
+   "price": 589900,
    "currency": "PLN",
    "vat": "faktura VAT",
    "vatDeductible": true,
@@ -389,7 +389,7 @@
    "origin": null,
    "note": "Carrera 4 PDK | cesja leasingu | faktura VAT 23%",
    "flags": [],
-   "pricePLN": 594900,
+   "pricePLN": 589900,
    "importPLN": null,
    "firstSeen": "2026-11-28",
    "priceHistory": [
@@ -400,9 +400,13 @@
     {
      "date": "2026-11-30",
      "price": 594900
+    },
+    {
+     "date": "2026-12-05",
+     "price": 589900
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6151000035",
@@ -445,7 +449,7 @@
      "price": 380000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6150454169",
@@ -488,7 +492,7 @@
      "price": 599000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6150436243",
@@ -531,7 +535,7 @@
      "price": 479900
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6150291268",
@@ -576,7 +580,7 @@
      "price": 549900
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6149456393",
@@ -619,52 +623,93 @@
      "price": 139900
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
-   "id": "oto-6148955822",
+   "id": "oto-6149206653",
    "source": "Otomoto",
    "country": "pl",
    "countryName": "Polska",
    "market": "PL",
-   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I8oiO.html",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I9ryt.html",
    "title": "Porsche 911 Carrera 4S",
    "variant": "Carrera 4S",
    "body": "Coupe",
-   "generation": "991.1",
-   "year": 2013,
+   "generation": "992.1",
+   "year": 2023,
    "firstReg": null,
-   "mileage": 75000,
-   "price": 365000,
+   "mileage": 14830,
+   "price": 655000,
    "currency": "PLN",
    "vat": null,
    "vatDeductible": null,
    "condition": "used",
    "colorExt": null,
    "colorInt": null,
-   "gearbox": "manualna",
-   "powerKw": 294,
+   "gearbox": "PDK",
+   "powerKw": 331,
    "owners": null,
    "accident": false,
    "dealer": "osoba prywatna",
-   "location": "Warszawa, Mazowieckie",
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/jakk007ik4dn2-OTOMOTOPL/image;s=640x480",
-   "listedAt": "2026-11-04T12:46:48Z",
-   "origin": "Stany Zjednoczone",
-   "note": "Porsche 911 Carrera 4S Manual | 76 tys. km | Sport Chrono | PSE I BOSE",
-   "flags": [
-    "import z USA/Kanady"
-   ],
-   "pricePLN": 365000,
+   "location": "Wrocław, Dolnośląskie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/zablgqpzx91c2-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-04T23:27:52Z",
+   "origin": "Polska",
+   "note": null,
+   "flags": [],
+   "pricePLN": 655000,
    "importPLN": null,
-   "firstSeen": "2026-11-28",
+   "firstSeen": "2026-12-05",
    "priceHistory": [
     {
-     "date": "2026-11-28",
-     "price": 365000
+     "date": "2026-12-05",
+     "price": 655000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "id": "oto-6149017868",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I8Ery.html",
+   "title": "Porsche 911 Carrera 4S PDK",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "997.2",
+   "year": 2009,
+   "firstReg": null,
+   "mileage": 121000,
+   "price": 239000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "PDK",
+   "powerKw": 283,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Wejherowo, Pomorskie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/31ewvt0higby-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-04T13:24:22Z",
+   "origin": null,
+   "note": "Porsche 911 Carrera 4S",
+   "flags": [],
+   "pricePLN": 239000,
+   "importPLN": null,
+   "firstSeen": "2026-12-05",
+   "priceHistory": [
+    {
+     "date": "2026-12-05",
+     "price": 239000
+    }
+   ],
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6147973667",
@@ -709,7 +754,7 @@
      "price": 179900
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6147044998",
@@ -752,7 +797,7 @@
      "price": 231000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6146996929",
@@ -795,7 +840,7 @@
      "price": 499900
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6143625904",
@@ -811,7 +856,7 @@
    "year": 2020,
    "firstReg": null,
    "mileage": 59126,
-   "price": 489000,
+   "price": 485000,
    "currency": "PLN",
    "vat": null,
    "vatDeductible": null,
@@ -831,16 +876,20 @@
    "flags": [
     "import z USA/Kanady"
    ],
-   "pricePLN": 489000,
+   "pricePLN": 485000,
    "importPLN": null,
    "firstSeen": "2026-11-28",
    "priceHistory": [
     {
      "date": "2026-11-28",
      "price": 489000
+    },
+    {
+     "date": "2026-12-05",
+     "price": 485000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   },
   {
    "id": "oto-6135754910",
@@ -883,7 +932,7 @@
      "price": 499000
     }
    ],
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-05"
   }
  ],
  "removed": [
@@ -1018,6 +1067,52 @@
    ],
    "lastSeen": "2026-12-03",
    "removedAt": "2026-12-04"
+  },
+  {
+   "id": "oto-6148955822",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I8oiO.html",
+   "title": "Porsche 911 Carrera 4S",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "991.1",
+   "year": 2013,
+   "firstReg": null,
+   "mileage": 75000,
+   "price": 365000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "manualna",
+   "powerKw": 294,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Warszawa, Mazowieckie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/jakk007ik4dn2-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-11-04T12:46:48Z",
+   "origin": "Stany Zjednoczone",
+   "note": "Porsche 911 Carrera 4S Manual | 76 tys. km | Sport Chrono | PSE I BOSE",
+   "flags": [
+    "import z USA/Kanady"
+   ],
+   "pricePLN": 365000,
+   "importPLN": null,
+   "firstSeen": "2026-11-28",
+   "priceHistory": [
+    {
+     "date": "2026-11-28",
+     "price": 365000
+    }
+   ],
+   "lastSeen": "2026-12-04",
+   "removedAt": "2026-12-05"
   }
  ]
 }
