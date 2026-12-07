@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-06T13:35:12.474Z",
+ "updatedAt": "2026-12-07T15:28:46.953Z",
  "rates": {
-  "EUR": 4.449,
-  "CHF": 4.822,
-  "date": "2026-12-04",
-  "table": "236/A/NBP/2026"
+  "EUR": 4.4395,
+  "CHF": 4.8021,
+  "date": "2026-12-07",
+  "table": "237/A/NBP/2026"
  },
  "status": {
   "otomoto": {
    "ok": true,
-   "count": 22
+   "count": 24
   }
  },
  "listings": [
@@ -54,7 +54,7 @@
      "price": 629900
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6152018821",
@@ -97,7 +97,7 @@
      "price": 234800
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6151972569",
@@ -140,7 +140,7 @@
      "price": 575000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6151881389",
@@ -183,7 +183,7 @@
      "price": 249000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6151768172",
@@ -230,7 +230,7 @@
      "price": 609000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6151716425",
@@ -273,7 +273,7 @@
      "price": 363911
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6151584469",
@@ -316,7 +316,7 @@
      "price": 220000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6151512010",
@@ -359,7 +359,7 @@
      "price": 669000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6151080766",
@@ -410,7 +410,7 @@
      "price": 589900
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6151000035",
@@ -453,7 +453,7 @@
      "price": 380000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6150631797",
@@ -496,7 +496,7 @@
      "price": 299999
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6150454169",
@@ -539,7 +539,7 @@
      "price": 599000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6150436243",
@@ -582,7 +582,7 @@
      "price": 479900
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6150291268",
@@ -627,7 +627,7 @@
      "price": 549900
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6149456393",
@@ -670,7 +670,7 @@
      "price": 139900
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6149206653",
@@ -713,7 +713,7 @@
      "price": 655000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6149017868",
@@ -756,7 +756,52 @@
      "price": 239000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "oto-6148955822",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I8oiO.html",
+   "title": "Porsche 911 Carrera 4S",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "991.1",
+   "year": 2013,
+   "firstReg": null,
+   "mileage": 75000,
+   "price": 365000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "manualna",
+   "powerKw": 294,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Warszawa, Mazowieckie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/jakk007ik4dn2-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-07T14:04:18Z",
+   "origin": "Stany Zjednoczone",
+   "note": "Porsche 911 Carrera 4S Manual | 76 tys. km | Sport Chrono | PSE I BOSE",
+   "flags": [
+    "import z USA/Kanady"
+   ],
+   "pricePLN": 365000,
+   "importPLN": null,
+   "firstSeen": "2026-12-07",
+   "priceHistory": [
+    {
+     "date": "2026-12-07",
+     "price": 365000
+    }
+   ],
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6147973667",
@@ -801,7 +846,7 @@
      "price": 179900
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6147044998",
@@ -844,7 +889,7 @@
      "price": 231000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6146996929",
@@ -887,7 +932,50 @@
      "price": 499900
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "oto-6145275309",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6HSVPH.html",
+   "title": "Porsche 911 Carrera 4 S Tiptronic",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "997.1",
+   "year": 2008,
+   "firstReg": null,
+   "mileage": 47600,
+   "price": 229000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "PDK",
+   "powerKw": 261,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Tychy, Śląskie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/91bvw58gy1y3-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-07T11:22:35Z",
+   "origin": "Japonia",
+   "note": "Porsche Carrera 4S 997",
+   "flags": [],
+   "pricePLN": 229000,
+   "importPLN": null,
+   "firstSeen": "2026-12-07",
+   "priceHistory": [
+    {
+     "date": "2026-12-07",
+     "price": 229000
+    }
+   ],
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6143625904",
@@ -936,7 +1024,7 @@
      "price": 485000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "oto-6135754910",
@@ -979,7 +1067,7 @@
      "price": 499000
     }
    ],
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   }
  ],
  "removed": [
@@ -1114,52 +1202,6 @@
    ],
    "lastSeen": "2026-12-03",
    "removedAt": "2026-12-04"
-  },
-  {
-   "id": "oto-6148955822",
-   "source": "Otomoto",
-   "country": "pl",
-   "countryName": "Polska",
-   "market": "PL",
-   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I8oiO.html",
-   "title": "Porsche 911 Carrera 4S",
-   "variant": "Carrera 4S",
-   "body": "Coupe",
-   "generation": "991.1",
-   "year": 2013,
-   "firstReg": null,
-   "mileage": 75000,
-   "price": 365000,
-   "currency": "PLN",
-   "vat": null,
-   "vatDeductible": null,
-   "condition": "used",
-   "colorExt": null,
-   "colorInt": null,
-   "gearbox": "manualna",
-   "powerKw": 294,
-   "owners": null,
-   "accident": false,
-   "dealer": "osoba prywatna",
-   "location": "Warszawa, Mazowieckie",
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/jakk007ik4dn2-OTOMOTOPL/image;s=640x480",
-   "listedAt": "2026-11-04T12:46:48Z",
-   "origin": "Stany Zjednoczone",
-   "note": "Porsche 911 Carrera 4S Manual | 76 tys. km | Sport Chrono | PSE I BOSE",
-   "flags": [
-    "import z USA/Kanady"
-   ],
-   "pricePLN": 365000,
-   "importPLN": null,
-   "firstSeen": "2026-11-28",
-   "priceHistory": [
-    {
-     "date": "2026-11-28",
-     "price": 365000
-    }
-   ],
-   "lastSeen": "2026-12-04",
-   "removedAt": "2026-12-05"
   }
  ]
 }
