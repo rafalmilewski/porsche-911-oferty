@@ -1,18 +1,104 @@
 {
- "updatedAt": "2026-12-07T15:28:46.953Z",
+ "updatedAt": "2026-12-08T15:33:15.719Z",
  "rates": {
-  "EUR": 4.4395,
-  "CHF": 4.8021,
-  "date": "2026-12-07",
-  "table": "237/A/NBP/2026"
+  "EUR": 4.4382,
+  "CHF": 4.7815,
+  "date": "2026-12-08",
+  "table": "238/A/NBP/2026"
  },
  "status": {
   "otomoto": {
    "ok": true,
-   "count": 24
+   "count": 26
   }
  },
  "listings": [
+  {
+   "id": "oto-6152178437",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6IlUEt.html",
+   "title": "Porsche 911 Carrera 4S",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "991.2/992.1?",
+   "year": 2019,
+   "firstReg": null,
+   "mileage": 89700,
+   "price": 428000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "PDK",
+   "powerKw": 331,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Kielce, Świętokrzyskie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/3b7rvxj7q4gd1-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-07T18:22:05Z",
+   "origin": "Polska",
+   "note": "FV 23% Porsche Carerra 4S 450KM Salon Polska Pełny Serwis 4 S",
+   "flags": [],
+   "pricePLN": 428000,
+   "importPLN": null,
+   "firstSeen": "2026-12-08",
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 428000
+    }
+   ],
+   "lastSeen": "2026-12-08"
+  },
+  {
+   "id": "oto-6152131379",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6IlIpt.html",
+   "title": "Porsche 911 Carrera 4 S",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "997.1",
+   "year": 2007,
+   "firstReg": null,
+   "mileage": 67000,
+   "price": 265000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "manualna",
+   "powerKw": 261,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Wrocław, Dolnośląskie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/kathwmeusr3u-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-08T14:43:19Z",
+   "origin": null,
+   "note": "Porsche 911 Carrera 4S manual",
+   "flags": [],
+   "pricePLN": 265000,
+   "importPLN": null,
+   "firstSeen": "2026-12-08",
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 265000
+    }
+   ],
+   "lastSeen": "2026-12-08"
+  },
   {
    "id": "oto-6152059908",
    "source": "Otomoto",
@@ -54,7 +140,7 @@
      "price": 629900
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6152018821",
@@ -97,7 +183,7 @@
      "price": 234800
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6151972569",
@@ -140,7 +226,7 @@
      "price": 575000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6151881389",
@@ -183,7 +269,7 @@
      "price": 249000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6151768172",
@@ -230,7 +316,7 @@
      "price": 609000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6151716425",
@@ -273,50 +359,7 @@
      "price": 363911
     }
    ],
-   "lastSeen": "2026-12-07"
-  },
-  {
-   "id": "oto-6151584469",
-   "source": "Otomoto",
-   "country": "pl",
-   "countryName": "Polska",
-   "market": "PL",
-   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6Ijq8l.html",
-   "title": "Porsche 911 Carrera 4",
-   "variant": "Carrera 4",
-   "body": "Coupe",
-   "generation": "997.1",
-   "year": 2006,
-   "firstReg": null,
-   "mileage": 53381,
-   "price": 220000,
-   "currency": "PLN",
-   "vat": null,
-   "vatDeductible": null,
-   "condition": "used",
-   "colorExt": null,
-   "colorInt": null,
-   "gearbox": "manualna",
-   "powerKw": 239,
-   "owners": null,
-   "accident": false,
-   "dealer": "osoba prywatna",
-   "location": "Grodzisk Wielkopolski, Wielkopolskie",
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/h2ytk7gq9e04-OTOMOTOPL/image;s=640x480",
-   "listedAt": "2026-11-08T09:50:29Z",
-   "origin": null,
-   "note": "Psm Chrono Bose Topgear",
-   "flags": [],
-   "pricePLN": 220000,
-   "importPLN": null,
-   "firstSeen": "2026-11-28",
-   "priceHistory": [
-    {
-     "date": "2026-11-28",
-     "price": 220000
-    }
-   ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6151512010",
@@ -359,7 +402,7 @@
      "price": 669000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6151080766",
@@ -410,7 +453,7 @@
      "price": 589900
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6151000035",
@@ -453,7 +496,7 @@
      "price": 380000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6150631797",
@@ -496,7 +539,7 @@
      "price": 299999
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6150454169",
@@ -539,7 +582,7 @@
      "price": 599000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6150436243",
@@ -582,7 +625,7 @@
      "price": 479900
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6150291268",
@@ -627,7 +670,7 @@
      "price": 549900
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6149456393",
@@ -670,7 +713,7 @@
      "price": 139900
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6149206653",
@@ -713,7 +756,7 @@
      "price": 655000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6149017868",
@@ -756,7 +799,7 @@
      "price": 239000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6148955822",
@@ -801,7 +844,7 @@
      "price": 365000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6147973667",
@@ -846,7 +889,50 @@
      "price": 179900
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
+  },
+  {
+   "id": "oto-6147826472",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I3Ewu.html",
+   "title": "Porsche 911 Carrera 4",
+   "variant": "Carrera 4",
+   "body": "Coupe",
+   "generation": "992.1",
+   "year": 2021,
+   "firstReg": null,
+   "mileage": 40200,
+   "price": 524500,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "PDK",
+   "powerKw": 283,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Warszawa, Mazowieckie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/tmwiqs90w0vg3-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-08T08:10:01Z",
+   "origin": "Niemcy",
+   "note": "992 Carrera 4 APPROVED BEZWYPADKOWY, Sport Chrono, Full Sport Design",
+   "flags": [],
+   "pricePLN": 524500,
+   "importPLN": null,
+   "firstSeen": "2026-12-08",
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 524500
+    }
+   ],
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6147044998",
@@ -889,7 +975,7 @@
      "price": 231000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6146996929",
@@ -932,7 +1018,7 @@
      "price": 499900
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6145275309",
@@ -975,7 +1061,7 @@
      "price": 229000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6143625904",
@@ -1024,7 +1110,7 @@
      "price": 485000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "id": "oto-6135754910",
@@ -1067,7 +1153,7 @@
      "price": 499000
     }
    ],
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   }
  ],
  "removed": [
@@ -1202,6 +1288,50 @@
    ],
    "lastSeen": "2026-12-03",
    "removedAt": "2026-12-04"
+  },
+  {
+   "id": "oto-6151584469",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6Ijq8l.html",
+   "title": "Porsche 911 Carrera 4",
+   "variant": "Carrera 4",
+   "body": "Coupe",
+   "generation": "997.1",
+   "year": 2006,
+   "firstReg": null,
+   "mileage": 53381,
+   "price": 220000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "manualna",
+   "powerKw": 239,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Grodzisk Wielkopolski, Wielkopolskie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/h2ytk7gq9e04-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-11-08T09:50:29Z",
+   "origin": null,
+   "note": "Psm Chrono Bose Topgear",
+   "flags": [],
+   "pricePLN": 220000,
+   "importPLN": null,
+   "firstSeen": "2026-11-28",
+   "priceHistory": [
+    {
+     "date": "2026-11-28",
+     "price": 220000
+    }
+   ],
+   "lastSeen": "2026-12-07",
+   "removedAt": "2026-12-08"
   }
  ]
 }
