@@ -1,18 +1,61 @@
 {
- "updatedAt": "2026-12-13T19:09:38.701Z",
+ "updatedAt": "2026-12-14T20:58:15.475Z",
  "rates": {
-  "EUR": 4.4788,
-  "CHF": 4.8276,
-  "date": "2026-12-11",
-  "table": "241/A/NBP/2026"
+  "EUR": 4.4621,
+  "CHF": 4.7941,
+  "date": "2026-12-14",
+  "table": "242/A/NBP/2026"
  },
  "status": {
   "otomoto": {
    "ok": true,
-   "count": 26
+   "count": 27
   }
  },
  "listings": [
+  {
+   "id": "oto-6152281409",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6Imlrj.html",
+   "title": "Porsche 911 Carrera 4S",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "996",
+   "year": 2004,
+   "firstReg": null,
+   "mileage": 179686,
+   "price": 198655,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "manualna",
+   "powerKw": 235,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Warszawa, Mazowieckie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/d16yvmc8a4xa-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-13T21:29:36Z",
+   "origin": null,
+   "note": "Porsche 911 Carrera 4S (996.2), manual, 320 KM, pełna historia ASO",
+   "flags": [],
+   "pricePLN": 198655,
+   "importPLN": null,
+   "firstSeen": "2026-12-14",
+   "priceHistory": [
+    {
+     "date": "2026-12-14",
+     "price": 198655
+    }
+   ],
+   "lastSeen": "2026-12-14"
+  },
   {
    "id": "oto-6152274633",
    "source": "Otomoto",
@@ -54,7 +97,7 @@
      "price": 275500
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6152267028",
@@ -97,7 +140,7 @@
      "price": 362500
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6152263358",
@@ -140,7 +183,7 @@
      "price": 589900
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6152231342",
@@ -185,7 +228,7 @@
      "price": 289000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6152178437",
@@ -201,7 +244,7 @@
    "year": 2019,
    "firstReg": null,
    "mileage": 89700,
-   "price": 428000,
+   "price": 516600,
    "currency": "PLN",
    "vat": null,
    "vatDeductible": null,
@@ -215,20 +258,24 @@
    "dealer": "osoba prywatna",
    "location": "Kielce, Świętokrzyskie",
    "img": "https://ireland.apollo.olxcdn.com/v1/files/3b7rvxj7q4gd1-OTOMOTOPL/image;s=640x480",
-   "listedAt": "2026-12-07T18:22:05Z",
+   "listedAt": "2026-12-14T12:38:14Z",
    "origin": "Polska",
    "note": "FV 23% Porsche Carerra 4S 450KM Salon Polska Pełny Serwis 4 S",
    "flags": [],
-   "pricePLN": 428000,
+   "pricePLN": 516600,
    "importPLN": null,
    "firstSeen": "2026-12-08",
    "priceHistory": [
     {
      "date": "2026-12-08",
      "price": 428000
+    },
+    {
+     "date": "2026-12-14",
+     "price": 516600
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6152131379",
@@ -271,7 +318,7 @@
      "price": 265000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6152059908",
@@ -314,7 +361,7 @@
      "price": 629900
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6152018821",
@@ -357,7 +404,7 @@
      "price": 234800
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6151972569",
@@ -400,7 +447,7 @@
      "price": 575000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6151881389",
@@ -443,7 +490,7 @@
      "price": 249000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6151768172",
@@ -494,7 +541,7 @@
      "price": 599000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6151716425",
@@ -537,7 +584,7 @@
      "price": 363911
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6151512010",
@@ -580,50 +627,7 @@
      "price": 669000
     }
    ],
-   "lastSeen": "2026-12-13"
-  },
-  {
-   "id": "oto-6151000035",
-   "source": "Otomoto",
-   "country": "pl",
-   "countryName": "Polska",
-   "market": "PL",
-   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6IgY5Z.html",
-   "title": "Porsche 911 Carrera 4S PDK",
-   "variant": "Carrera 4S",
-   "body": "Coupe",
-   "generation": "991.1",
-   "year": 2014,
-   "firstReg": null,
-   "mileage": 187815,
-   "price": 380000,
-   "currency": "PLN",
-   "vat": null,
-   "vatDeductible": null,
-   "condition": "used",
-   "colorExt": null,
-   "colorInt": null,
-   "gearbox": "PDK",
-   "powerKw": 294,
-   "owners": null,
-   "accident": false,
-   "dealer": "osoba prywatna",
-   "location": "Łódź, Łódzkie",
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/iihvhdrgeb3i3-OTOMOTOPL/image;s=640x480",
-   "listedAt": "2026-11-14T08:43:35Z",
-   "origin": null,
-   "note": "Porsche 911 Carrera 4S",
-   "flags": [],
-   "pricePLN": 380000,
-   "importPLN": null,
-   "firstSeen": "2026-11-28",
-   "priceHistory": [
-    {
-     "date": "2026-11-28",
-     "price": 380000
-    }
-   ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6150750407",
@@ -668,7 +672,7 @@
      "price": 429000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6150631797",
@@ -711,7 +715,7 @@
      "price": 299999
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6150436243",
@@ -754,7 +758,7 @@
      "price": 479900
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6150291268",
@@ -799,7 +803,7 @@
      "price": 549900
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6149017868",
@@ -842,7 +846,7 @@
      "price": 239000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6148955822",
@@ -887,7 +891,7 @@
      "price": 365000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6147973667",
@@ -932,7 +936,7 @@
      "price": 179900
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6147826472",
@@ -975,7 +979,50 @@
      "price": 524500
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
+  },
+  {
+   "id": "oto-6147598652",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I2HeY.html",
+   "title": "Porsche 911 Carrera 4 PDK",
+   "variant": "Carrera 4",
+   "body": "Coupe",
+   "generation": "991.1",
+   "year": 2013,
+   "firstReg": null,
+   "mileage": 34000,
+   "price": 360000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "PDK",
+   "powerKw": 257,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Nowa Dęba, Podkarpackie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/ow5bsacdyfyl-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-14T20:25:36Z",
+   "origin": "Japonia",
+   "note": "Porsche 911 carrera 4 2013r PDK Sport Chrono PIĘKNA!",
+   "flags": [],
+   "pricePLN": 360000,
+   "importPLN": null,
+   "firstSeen": "2026-12-14",
+   "priceHistory": [
+    {
+     "date": "2026-12-14",
+     "price": 360000
+    }
+   ],
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6147044998",
@@ -1018,7 +1065,7 @@
      "price": 231000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6145275309",
@@ -1061,7 +1108,7 @@
      "price": 229000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6143625904",
@@ -1110,7 +1157,7 @@
      "price": 485000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "oto-6135754910",
@@ -1157,7 +1204,7 @@
      "price": 479000
     }
    ],
-   "lastSeen": "2026-12-13"
+   "lastSeen": "2026-12-14"
   }
  ],
  "removed": [
@@ -1608,6 +1655,50 @@
    ],
    "lastSeen": "2026-12-12",
    "removedAt": "2026-12-13"
+  },
+  {
+   "id": "oto-6151000035",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6IgY5Z.html",
+   "title": "Porsche 911 Carrera 4S PDK",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "991.1",
+   "year": 2014,
+   "firstReg": null,
+   "mileage": 187815,
+   "price": 380000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "PDK",
+   "powerKw": 294,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Łódź, Łódzkie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/iihvhdrgeb3i3-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-11-14T08:43:35Z",
+   "origin": null,
+   "note": "Porsche 911 Carrera 4S",
+   "flags": [],
+   "pricePLN": 380000,
+   "importPLN": null,
+   "firstSeen": "2026-11-28",
+   "priceHistory": [
+    {
+     "date": "2026-11-28",
+     "price": 380000
+    }
+   ],
+   "lastSeen": "2026-12-13",
+   "removedAt": "2026-12-14"
   }
  ]
 }
