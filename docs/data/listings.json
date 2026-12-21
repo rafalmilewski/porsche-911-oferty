@@ -1,18 +1,104 @@
 {
- "updatedAt": "2026-12-20T10:12:30.419Z",
+ "updatedAt": "2026-12-21T11:53:38.371Z",
  "rates": {
-  "EUR": 4.447,
-  "CHF": 4.7825,
-  "date": "2026-12-18",
-  "table": "246/A/NBP/2026"
+  "EUR": 4.429,
+  "CHF": 4.7695,
+  "date": "2026-12-21",
+  "table": "247/A/NBP/2026"
  },
  "status": {
   "otomoto": {
    "ok": true,
-   "count": 25
+   "count": 26
   }
  },
  "listings": [
+  {
+   "id": "oto-6152413153",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6ImTId.html",
+   "title": "Porsche 911 Carrera 4S PDK",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "997.2",
+   "year": 2009,
+   "firstReg": null,
+   "mileage": 90000,
+   "price": 255000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "PDK",
+   "powerKw": 283,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Łódź, Łódzkie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/rnu44glpmzz72-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-20T15:00:33Z",
+   "origin": "Włochy",
+   "note": "Porsche 911 Carrera Cabrio PDK  bezwypadkowy",
+   "flags": [],
+   "pricePLN": 255000,
+   "importPLN": null,
+   "firstSeen": "2026-12-21",
+   "priceHistory": [
+    {
+     "date": "2026-12-21",
+     "price": 255000
+    }
+   ],
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "oto-6152354595",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6ImEtJ.html",
+   "title": "Porsche 911 Carrera 4S PDK",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "997.2",
+   "year": 2011,
+   "firstReg": null,
+   "mileage": 75351,
+   "price": 139000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "PDK",
+   "powerKw": 283,
+   "owners": null,
+   "accident": false,
+   "dealer": "USCARS Tarnów - import z USA",
+   "location": "Tarnów, Małopolskie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/f91ufbo2y4c4-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-12-21T07:09:15Z",
+   "origin": null,
+   "note": "Carrera 4S / AWD",
+   "flags": [],
+   "pricePLN": 139000,
+   "importPLN": null,
+   "firstSeen": "2026-12-21",
+   "priceHistory": [
+    {
+     "date": "2026-12-21",
+     "price": 139000
+    }
+   ],
+   "lastSeen": "2026-12-21"
+  },
   {
    "id": "oto-6152281409",
    "source": "Otomoto",
@@ -54,7 +140,7 @@
      "price": 198655
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6152274633",
@@ -97,7 +183,7 @@
      "price": 275500
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6152267028",
@@ -140,7 +226,7 @@
      "price": 362500
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6152263358",
@@ -183,7 +269,7 @@
      "price": 589900
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6152231342",
@@ -228,7 +314,7 @@
      "price": 289000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6152178437",
@@ -275,7 +361,7 @@
      "price": 516600
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6152131379",
@@ -318,7 +404,7 @@
      "price": 265000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6152059908",
@@ -361,7 +447,7 @@
      "price": 629900
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6152018821",
@@ -404,7 +490,7 @@
      "price": 234800
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6151972569",
@@ -447,7 +533,7 @@
      "price": 575000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6151881389",
@@ -490,7 +576,7 @@
      "price": 249000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6151768172",
@@ -541,7 +627,7 @@
      "price": 599000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6151512010",
@@ -584,7 +670,7 @@
      "price": 669000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6150750407",
@@ -629,7 +715,7 @@
      "price": 429000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6150631797",
@@ -676,7 +762,7 @@
      "price": 325999
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6150454169",
@@ -719,7 +805,7 @@
      "price": 599000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6150436243",
@@ -762,7 +848,7 @@
      "price": 479900
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6150291268",
@@ -807,7 +893,7 @@
      "price": 549900
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6149017868",
@@ -854,7 +940,7 @@
      "price": 235000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6148955822",
@@ -899,7 +985,7 @@
      "price": 365000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6147973667",
@@ -944,7 +1030,7 @@
      "price": 179900
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6147826472",
@@ -987,7 +1073,7 @@
      "price": 524500
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6147598652",
@@ -1030,50 +1116,7 @@
      "price": 360000
     }
    ],
-   "lastSeen": "2026-12-20"
-  },
-  {
-   "id": "oto-6147044998",
-   "source": "Otomoto",
-   "country": "pl",
-   "countryName": "Polska",
-   "market": "PL",
-   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I0nd4.html",
-   "title": "Porsche 911 Carrera 4 S",
-   "variant": "Carrera 4S",
-   "body": "Coupe",
-   "generation": "997.1",
-   "year": 2006,
-   "firstReg": null,
-   "mileage": 80588,
-   "price": 231000,
-   "currency": "PLN",
-   "vat": null,
-   "vatDeductible": null,
-   "condition": "used",
-   "colorExt": null,
-   "colorInt": null,
-   "gearbox": "manualna",
-   "powerKw": 280,
-   "owners": null,
-   "accident": false,
-   "dealer": "osoba prywatna",
-   "location": "Wrocław, Dolnośląskie",
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/4qieworplnnf3-OTOMOTOPL/image;s=640x480",
-   "listedAt": "2026-11-20T20:30:19Z",
-   "origin": null,
-   "note": null,
-   "flags": [],
-   "pricePLN": 231000,
-   "importPLN": null,
-   "firstSeen": "2026-11-28",
-   "priceHistory": [
-    {
-     "date": "2026-11-28",
-     "price": 231000
-    }
-   ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   },
   {
    "id": "oto-6145275309",
@@ -1116,7 +1159,7 @@
      "price": 229000
     }
    ],
-   "lastSeen": "2026-12-20"
+   "lastSeen": "2026-12-21"
   }
  ],
  "removed": [
@@ -1577,6 +1620,50 @@
    ],
    "lastSeen": "2026-12-19",
    "removedAt": "2026-12-20"
+  },
+  {
+   "id": "oto-6147044998",
+   "source": "Otomoto",
+   "country": "pl",
+   "countryName": "Polska",
+   "market": "PL",
+   "url": "https://www.otomoto.pl/osobowe/oferta/porsche-911-ID6I0nd4.html",
+   "title": "Porsche 911 Carrera 4 S",
+   "variant": "Carrera 4S",
+   "body": "Coupe",
+   "generation": "997.1",
+   "year": 2006,
+   "firstReg": null,
+   "mileage": 80588,
+   "price": 231000,
+   "currency": "PLN",
+   "vat": null,
+   "vatDeductible": null,
+   "condition": "used",
+   "colorExt": null,
+   "colorInt": null,
+   "gearbox": "manualna",
+   "powerKw": 280,
+   "owners": null,
+   "accident": false,
+   "dealer": "osoba prywatna",
+   "location": "Wrocław, Dolnośląskie",
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/4qieworplnnf3-OTOMOTOPL/image;s=640x480",
+   "listedAt": "2026-11-20T20:30:19Z",
+   "origin": null,
+   "note": null,
+   "flags": [],
+   "pricePLN": 231000,
+   "importPLN": null,
+   "firstSeen": "2026-11-28",
+   "priceHistory": [
+    {
+     "date": "2026-11-28",
+     "price": 231000
+    }
+   ],
+   "lastSeen": "2026-12-20",
+   "removedAt": "2026-12-21"
   }
  ]
 }
